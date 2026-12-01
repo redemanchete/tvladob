@@ -312,9 +312,6 @@ https://cdn.mbcbrasil.tv.br/mbc_web/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/vSKVrvH.png" group-title="Variedades - Brasil", New Brasil (LG Channels Brasil)
 https://amg01391-sbtinfast-amg01391c5-lg-br-6099.playouts.now.amagi.tv/playlist/amg01391-addigital-newbrasil-lgbr/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://ontvbrasil.com.br/wp-content/uploads/2025/07/Logo-e1763495379392.png" group-title="Variedades - Brasil", OnTV Brasil (São Paulo/SP)
-https://ikki.hubcloud.tv.br/OnTV/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xeW2Hsa.png" group-title="Variedades - Brasil", Qtal Channel (Brasil)
 https://stmv1.transmissaodigital.com/qtalchannel/qtalchannel/playlist.m3u8
 
@@ -339,8 +336,8 @@ https://video10.logicahost.com.br/soutv/soutv/chunklist_w542453953.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xrbBNPa.png" group-title="Variedades - Brasil", TV Aracati (Aracati/CE)
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/redemanchete/tvladob/refs/heads/main/tvinfinito.jpeg" group-title="Variedades - Brasil", TV Infinito (Brasil)
-https://isaocorp.cloudecast.com/tvdapesca/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/B4EX5I5.png" group-title="Variedades - Brasil", TV Portuguesa (Soul TV)
+https://tvportuguesa.myemail.pt:8888/live/stream1_aac/audio2_stream.m3u8?session=1fad7a78-42ea-4e52-b5e6-b2b406a6dd3e
 
 #EXTINF:-1 tvg-logo="https://imgur.com/uiT62N6.png" group-title="Variedades - Brasil", TV Sonata (Caieiras/SP)
 https://video04.logicahost.com.br/isonata/isonata/playlist.m3u8
@@ -384,15 +381,6 @@ https://streaming-live.rtp.pt/liverepeater/smil:estudoemcasa.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/Institutional_RTPMundo_Horizontal_NegativoCor_thumb@2x.png" group-title="Variedades - Mundo", RTP Mundo (Portugal)
 https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/5/51/Logo_SIC_2018.png" group-title="Variedades - Mundo", SIC (Portugal)
-https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/b89cc37caa6d418eb423cf092a2ef970/index_4.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC-Alta-Definição.png" group-title="Variedades - Mundo", SIC Alta Definição (Portugal)
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC-Replay.png" group-title="Variedades - Mundo", SIC Replay (Portugal)
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TDM-Teledifusão_de_Macau.png" group-title="Variedades - Mundo", TDM (Macau)
 https://globallive.tdm.com.mo/ch2/ch2.live/chunklist_w1921037923.m3u8
 
@@ -419,6 +407,9 @@ https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/22/Estrella_TV_Logo_2020.png" group-title="Variedades - Mundo", Estrella TV (Samsung TV Plus EUA)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatvsmsng-samsungus/playlist.m3u8?ads.did=%7BPSID%7D&ads.dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.coppa=0
 
+#EXTINF:-1 tvg-logo="https://imgur.com/TYbRZWe.png" group-title="Variedades - Mundo", Peru Channel (Soul TV)
+https://video04.logicahost.com.br/entertainmentplay/entertainmentplay/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fe/Telepac%C3%ADfico.png" group-title="Variedades - Mundo", Telepacífico (Colômbia)
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/022/playlist.m3u8
 
@@ -442,7 +433,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-lovepetsemea-
 #EXTINF:-1 tvg-logo="https://imgur.com/VmtDnLi.png" group-title="Bichos", My Little Pet (EUA)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5484
 
-#EXTINF:-1 tvg-logo="https://petloverstv.com.br/storage/357/config/wOGMwRzqM8NFLREhXRIK6xmxvcSrJv4To8JFwehp.jpg" group-title="Bichos", Petlovers TV (São Paulo/SP)
+#EXTINF:-1 tvg-logo="https://petloverstv.com.br/storage/357/config/wOGMwRzqM8NFLREhXRIK6xmxvcSrJv4To8JFwehp.jpg" group-title="Bichos", Petlovers TV (Soul TV)
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ270002855_20230222T042936SQUARE.png_20230222042937.png" group-title="Bichos", The Pet Collective (Samsung TV Plus Brasil)
@@ -486,21 +477,6 @@ https://amg00740-sofa-amg00740c22-lg-br-9875.playouts.now.amagi.tv/playlist/amg0
 
 #EXTINF:-1 tvg-logo="https://poop.tv.br/wp-content/uploads/2024/06/cropped-logo-pooptv-300x228.png" group-title="Comédia", Poop TV (Brasil)
 https://stream.ichibansys.com:3522/stream/play.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/4MBEVJQ.png" group-title="Comédia", South Park (Pluto TV Brasil)
-https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/4MBEVJQ.png" group-title="Comédia", South Park - Coleção Cartman (Pluto TV Brasil)
-https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/4MBEVJQ.png" group-title="Comédia", South Park - Coleção Kenny (Pluto TV Brasil)
-https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/4MBEVJQ.png" group-title="Comédia", South Park - Coleção Kyle (Pluto TV Brasil)
-https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/4MBEVJQ.png" group-title="Comédia", South Park - Coleção Stan (Pluto TV Brasil)
-https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
 
 ---
 
@@ -1651,6 +1627,9 @@ https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8887808ea345
 
 #EXTINF:-1 tvg-logo="https://imgur.com/I4xJyLl.png" group-title="Notícias - Economia e Mercados", Canal Rural (São Paulo/SP)
 https://amg26188-amg26188c2-amgplt0026.playout.now3.amagi.tv/playlist/amg26188-amg26188c2-amgplt0026/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.url=[URL]&ads.ic=[IC]&ads.coppa=[COPPA]&ads.iu=[IU]&ads.idtype=[IDTYPE]&ads.lmt=[LMT]&ads.content_livestream=[CONTENT_LIVESTREAM]&ads.gpp=[GPP]&ads.channel_name=[CHANNEL_NAME]&ads.network_name=[NETWORK_NAME]&ads.gpp_sid=[GPP_SID]&ads.prodq=[PRODQ]&ads.inv_partner_domain=[INV_PARTNER_DOMAIN]&ads.schain=[SCHAIN]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
+
+#EXTINF:-1 tvg-logo="https://imgur.com/sks0v0J.png" group-title="Notícias - Economia e Mercados", Coletiva TV (Porto Alegre/RS)
+https://video02.logicahost.com.br/coletivatv/coletivatv/playlist.m3u8
 
 #EXTINF:-1 ttvg-logo="https://i.imgur.com/3rHuAWH.png" group-title="Notícias - Economia e Mercados", CNN Brasil Money (LG Channels Brasil)
 https://amg01391-sbtinfast-amg01391c11-lg-br-9982.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnmoneyhevc-lgbr/playlist.m3u8
