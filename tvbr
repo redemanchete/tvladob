@@ -19,7 +19,7 @@ https://cdn.aws.eitvcloud.com/account351-i1495/event/canalsaude/auto.m3u8
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/5tHkE33.png" group-title="Públicos/Educativos - Brasil", Cultura Fast (Samsung TV Plus Brasil)
-https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/1d6701eb61814b0687c392a010ac0db7/playlist.m3u8
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r18rHyH.png" group-title="Públicos/Educativos - Brasil", Cultura / Catve (Cascavel/PR)
 https://5b33b873179a2.streamlock.net:1443/live/livestream/chunklist_w1432013485.m3u8
@@ -34,7 +34,7 @@ https://tbc.zoeweb.tv/tbc/ngrp:tbc_all/playlist.m3u8
 https://stream01.digilab.com.br/fertel/live/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/LOGO_NOVA_PNG.png" group-title="Públicos/Educativos - Brasil", Cultura / TV Nova (Olinda/PE)
-https://acesso.ecast.site:3675/live/novatvlive.m3u8
+https://stream.ecast.com.br/nova-tv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/nECvgVD.png" group-title="Públicos/Educativos - Brasil", Cultura / TVC (Três Lagoas/MS)
 https://rdcbn.brasilstream.com.br/hls/rdcbn/index.m3u8
@@ -56,9 +56,6 @@ https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/23/TVE_RS_2024.png" group-title="Públicos/Educativos - Brasil", TV Brasil / TVE (Porto Alegre/RS)
 http://streaming.procergs.com.br:1935/tve/stve/chunklist_w1178284874.m3u8
-
-#EXTINF:-1 tvg-logo="https://tveradioencontrodasaguas.com.br/wp-content/uploads/2020/01/cropped-logo_radio_tv_encontro_das_aguas.png" group-title="Públicos/Educativos - Brasil", TV Brasil / TV Encontro das Águas (Manaus/AM)
-https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
 
 #EXTINF: -1 tvg-logo="https://imgur.com/9lcmme4.png" group-title="Públicos/Educativos - Brasil", TV Brasil Internacional
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
@@ -87,11 +84,11 @@ https://cdn.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/w1CdGsI.png" group-title="Redes Abertas e Afiliadas - Brasil", Gazeta / 40gtv (Lauro de Freitas/BA)
 https://40gtv-aovivo.nuvemplay.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://tvc21.com.br/wp-content/uploads/2022/05/LOGO-SITE-TVC.png" group-title="Redes Abertas e Afiliadas - Brasil", Gazeta / TV Cidade (Araçatuba/SP)
+#EXTINF:-1 tvg-logo="https://tvc21.com.br/uploads/img_6a19b33e35af28.99592410.png" group-title="Redes Abertas e Afiliadas - Brasil", Gazeta / TV Cidade (Araçatuba/SP)
 https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/Rede_Bahia_logo_%282025%29.png" group-title="Redes Abertas e Afiliadas - Brasil", Globo / TV Bahia (Salvador/BA)
-http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
+http://offthesun.net/live/Q95xJg/7gkKXe/132028.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/TV_Meio_Norte_2025_logo.jpg" group-title="Redes Abertas e Afiliadas - Brasil", Meio Norte (Teresina/PI)
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
@@ -129,9 +126,6 @@ https://tv02.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Logo_rede_pampa.png" group-title="Redes Abertas e Afiliadas - Brasil", RedeTV! / TV Pampa (Porto Alegre/RS)
 https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/a51KTYk.png" group-title="Redes Abertas e Afiliadas - Brasil", RedeTV! / TV Pantanal (Cuiabá/MT)
-https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://imgur.com/LwnPRi3.png" group-title="Redes Abertas e Afiliadas - Brasil", RedeTV! / TV SGC (Porto Velho/RO)
 https://5b33b873179a2.streamlock.net:1443/canal17/livestream/playlist.m3u8
 
@@ -154,19 +148,16 @@ https://stmv1.samcast.com.br/cltv/cltv/playlist.m3u8
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/5YQl3Y0.png" group-title="Regionais Abertos - Brasil", EUTV - Banda Ku (Brasil)
-https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8
+https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png" group-title="Regionais Abertos - Brasil", ISTV (Guarujá/SP)
-https://video08.logicahost.com.br/istvnacional/srt.stream/istvnacional.m3u8
+https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://poa24horas.com.br/wp-content/uploads/2025/07/Logo-POA-24horas-Preto.png" group-title="Regionais Abertos - Brasil", Porto Alegre 24 Horas TV (Porto Alegre/RS)
 https://rtisoluctions.com.br/hls/test.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/RFTV_logo_2023.png" group-title="Regionais Abertos - Brasil", RFTV (Campinas/SP)
 https://tv03.zas.media:1936/rftv/rftv/chunklist_w1430935050.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/redemanchete/tvladob/refs/heads/main/rtntv.png" group-title="Regionais Abertos - Brasil", RTN TV (São Paulo/SP)
-https://tv01.zas.media:1936/rtntv/rtntv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/P4tnfXs.png" group-title="Regionais Abertos - Brasil", TV Metrópole (Caucaia/CE)
 https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
@@ -192,9 +183,6 @@ https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
 
 >> REGIONAIS FECHADOS/WEB - BRASIL
 
-#EXTINF:-1 tvg-logo="https://imgur.com/xFqwWfy.png" group-title="Regionais Fechados/Web - Brasil", BR8 TV (São José do Rio Preto/SP)
-https://cdn.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://imgur.com/BHi6W84.png" group-title="Regionais Fechados/Web - Brasil", Canal Plural (São José dos Campos/SP)
 https://stmv2.samcast.com.br/osc6197/osc6197/playlist.m3u8
 
@@ -219,9 +207,6 @@ https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/6KHGXbM.png" group-title="Regionais Fechados/Web - Brasil", TCM 10 (Mossoró/RN)
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/9cb57955f213adfeea297face1e6315a6d35231b24fc481299e884ed8d6a0e2c.png" group-title="Regionais Fechados/Web - Brasil", TV A Folha (Palmas/PR)
-https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://imgur.com/plXLd8b.png" group-title="Regionais Fechados/Web - Brasil", TV Aberta SP (São Paulo/SP)
 https://br5093.streamingdevideo.com.br/tvaberto/tvaberto/playlist.m3u8
 
@@ -233,9 +218,6 @@ https://video10.logicahost.com.br/tvmon/tvmon/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/1kCCGkS.png" group-title="Regionais Fechados/Web - Brasil", TV Praia Grande (Praia Grande/SP)
 https://video01.brascast.com/christiane1532/christiane1532/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/1anXdqS.png" group-title="Regionais Fechados/Web - Brasil", TVC-Rio (Rio de Janeiro/RJ)
-https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
 
 #EXTINF: -1 tvg-logo="https://imgur.com/or8rkdG.png" group-title="Regionais Fechados/Web - Brasil", TVCOM (Maceió/AL)
 https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
@@ -325,7 +307,7 @@ https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://mbcbrasil.tv.br/wp-content/uploads/sites/42/2025/07/LOGO_EB2023-1920-x-1080-px-10.png" group-title="Variedades - Brasil", MBC Brasil (Curitiba/PR)
-https://stmv8.samcast.com.br/eudes3221/eudes3221/playlist.m3u8
+https://cdn.mbcbrasil.tv.br/mbc_web/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/vSKVrvH.png" group-title="Variedades - Brasil", New Brasil (LG Channels Brasil)
 https://amg01391-sbtinfast-amg01391c5-lg-br-6099.playouts.now.amagi.tv/playlist/amg01391-addigital-newbrasil-lgbr/playlist.m3u8
