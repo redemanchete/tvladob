@@ -395,7 +395,7 @@ https://s46.maxcast.com.br:8751/live?id=164163593280
 #EXTINF:-1 tvg-logo="https://wfuv.org/modules/custom/wfuv_sync/img/history-item-image.png" group-title="Rádio FM - Mundo", 90.7 - WFUV (Nova York/EUA)
 https://onair.wfuv.org/onair-aacplus
 
-#EXTINF:-1 tvg-logo="https://www.rm.co.mz/wp-content/uploads/2021/06/rm-logo.png" group-title="Rádio FM - Mundo", 91.3 - Alfa FM (Cidade do México/México)
+#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio4845_1486748063.jpg" group-title="Rádio FM - Mundo", 91.3 - Alfa FM (Cidade do México/México)
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC_SC
 
 #EXTINF:-1 tvg-logo="https://www.rm.co.mz/wp-content/uploads/2021/06/rm-logo.png" group-title="Rádio FM - Mundo", 92.3 - RM Antena Nacional (Maputo/Moçambique)
