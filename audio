@@ -3,7 +3,7 @@
 >> LISTA ESTRITAMENTE PESSOAL, SEM CARÁTER COMERCIAL
 
 
-ATUALIZADA EM 02/10/2026
+ATUALIZADA EM 01/12/2026
 
 
 >> RÁDIO FM - BRASIL
@@ -53,7 +53,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio206011_1778665932.png" group-title="Rádio FM - Brasil", 90.7 - LongPlay FM (Capão Bonito/SP)
 https://stma1.pluscast.net.br:8214/stream?1781726295391
 
-#EXTINF:-1 tvg-logo="https://tudoradio.com/img/uploads/noticias/6a43c8ba5aa43.png" group-title="Rádio FM - Brasil", 90.9 - MyNews VIP FM (São Bernardo do Campo/SP)
+#EXTINF:-1 tvg-logo="https://vipfm.com.br/imagens/layout/vipfm2.jpg" group-title="Rádio FM - Brasil", 90.9 - VIP FM (São Bernardo do Campo/SP)
 https://streaming.inweb.com.br/vipfm2
 
 #EXTINF:-1 tvg-logo="https://tudoradio.com/img/uploads/radios/64ffcd3d16543.png" group-title="Rádio FM - Brasil", 91.3 - Rádio Disney (São Paulo/SP)
@@ -141,7 +141,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/DISFUSORA_RBAA
 https://streaming.inweb.com.br/energia
 
 #EXTINF:-1 tvg-logo="https://tveradioencontrodasaguas.com.br/wp-content/uploads/2020/01/cropped-logo_radio_tv_encontro_das_aguas.png" group-title="Rádio FM - Brasil", 97.7 - Rádio Encontro das Águas (Manaus/AM)
-https://stm23.xcast.com.br:9236/stream
+https://stm1.uppcast.info:7008/stream
 
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/69fb21_bdce52e34df248d2adf3dcb8cc90c6e9~mv2.png" group-title="Rádio FM - Brasil", 98.1 - Hot 98 FM Unimes (Santos/SP)
 https://ice-br.fabricahost.com.br/play/hot98fm
@@ -175,9 +175,6 @@ https://rrdns-megasistema.webnow.com.br/diario.aac
 
 #EXTINF:-1 tvg-logo="https://tudoradio.com/img/uploads/noticias/6a8864c2e7cb4.png" group-title="Rádio FM - Brasil", 99.7 - Saudade FM (Santos/SP)
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FM.mp3
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Rede_Transam%C3%A9rica_logo.png" group-title="Rádio FM - Brasil", 99.7 - Transamérica (Balneário Camboriú/SC)
-https://radio02.zas.media/proxy/trans99/stream
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/JB_FM_logo.png" group-title="Rádio FM - Brasil", 99.9 - JBFM (Rio de Janeiro/RJ)
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC.aac
@@ -272,8 +269,11 @@ https://stream01.digilab.com.br/fertel/radio/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tudoradio.com/img/uploads/radios/radio_transfm1047sp.png" group-title="Rádio FM - Brasil", 104.7 - Transcontinental FM (Mogi das Cruzes/SP)
 https://ice.fabricahost.com.br/transcontinentalsp48
 
-#EXTINF:-1 tvg-logo="https://static-media.streema.com/media/cache/05/dc/05dcf7993801fcd1fa47dc019fd8acde.png" group-title="Rádio FM - Brasil", 105.1 - 105 FM (Jundiaí/SP)
-http://148.72.158.239:8010/live
+#EXTINF:-1 tvg-logo="https://tudoradio.com/img/uploads/radios/radio_105fmjundiai.png" group-title="Rádio FM - Brasil", 105.1 - 105 FM (Jundiaí/SP)
+https://virtues.live:8314/stream
+
+#EXTINF:-1 tvg-logo="https://tudoradio.com/img/uploads/radios/radio_tabajarafm1055joaopessoa.png" group-title="Rádio FM - Brasil", 105.7 - Rádio Tabajara (João Pessoa/PB)
+https://stm2.xcast.com.br:7524/stream
 
 #EXTINF:-1 tvg-logo="https://tudoradio.com/img/uploads/noticias/690f582f6403e.png" group-title="Rádio FM - Brasil", 105.7 - Forbes Radio (São Paulo/SP)
 https://9176.brasilstream.com.br/stream
@@ -371,11 +371,17 @@ https://hts07.brascast.com:13038/live
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/fd7df4_b19d4fd5d0b749648ab07bb17724a5ab~mv2.png" group-title="Radcom - Brasil", Rádio Tucuruvi 87.5 (São Paulo/SP)
 https://centova4.transmissaodigital.com:20260/stream
 
+#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio35570_1506949504.jpg" group-title="Radcom - Brasil", Rádio Ipanema Comunitária 87.9 (Porto Alegre/RS)
+https://stream02.ouveai.com.br/8058/stream?1796172126435
+
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio22490_1573564389.jpg" group-title="Radcom - Brasil", Rádio Campeche 98.3 (Florianópolis/SC)
 https://hts04.brascast.com:8324/live
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio17658_1551091206.jpg" group-title="Radcom - Brasil", Bicuda FM 98.7 (Rio de Janeiro/RJ)
 https://stm21.srvaudio.com.br:10920/stream?1741406078099
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/PopRio.png" group-title="Radcom - Brasil", Pop Rio FM 98.7 (Rio de Janeiro/RJ)
+https://stm17.xcast.com.br:7114/stream/
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio18590_1698052536.jpg" group-title="Radcom - Brasil", Gaivota FM 104.9 (Ubatuba/SP)
 https://servidor19.brlogic.com:7026/live?1765847696923
@@ -388,6 +394,9 @@ https://s46.maxcast.com.br:8751/live?id=164163593280
 
 #EXTINF:-1 tvg-logo="https://wfuv.org/modules/custom/wfuv_sync/img/history-item-image.png" group-title="Rádio FM - Mundo", 90.7 - WFUV (Nova York/EUA)
 https://onair.wfuv.org/onair-aacplus
+
+#EXTINF:-1 tvg-logo="https://www.rm.co.mz/wp-content/uploads/2021/06/rm-logo.png" group-title="Rádio FM - Mundo", 91.3 - Alfa FM (Cidade do México/México)
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC_SC
 
 #EXTINF:-1 tvg-logo="https://www.rm.co.mz/wp-content/uploads/2021/06/rm-logo.png" group-title="Rádio FM - Mundo", 92.3 - RM Antena Nacional (Maputo/Moçambique)
 https://node.stream-africa.com:8443/AntenaNacional
@@ -458,14 +467,11 @@ https://centova5.transmissaodigital.com:20104/live
 #EXTINF:-1 tvg-logo="https://www.vip-radios.fm/wp-content/uploads/fly-images/227/Bossa-Nova-Brazil-600x600-314x314-c.jpg" group-title="Web Rádio - Brasil", Bossa Nova Brazil (Rio de Janeiro/RJ)
 https://radio2.vip-radios.fm:18009/stream-128kmp3-BossaNovaBrazil
 
-#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio260791_1741790438.jpg" group-title="Web Rádio - Brasil", Brasil 2000 (São Paulo/SP)
-https://stm11.srvstm.com:6798/stream?1755057350495
+#EXTINF:-1 tvg-logo="https://brasil2000fm.com.br/wp-content/uploads/2025/03/cropped-cropped-cropped-cropped-FAVICON-1.jpg" group-title="Web Rádio - Brasil", Brasil 2000 (São Paulo/SP)
+https://app.micast.com.br/radio/brasil-2000-fm
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio29740_1470932128.jpg" group-title="Web Rádio - Brasil", Clássicos do Funk (Rio de Janeiro/RJ)
 https://radio.saopaulo01.com.br/9812/stream
-
-#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio29852_1539802542.jpg" group-title="Web Rádio - Brasil", Dance Music 90 (São Paulo/SP)
-http://stm17.xcast.com.br:9404/stream
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio25236_1464190289.png" group-title="Web Rádio - Brasil", Difusora 960 (São Paulo/SP)
 https://s23.maxcast.com.br:8130/live?id=398256527206
@@ -518,8 +524,8 @@ https://c15.radioboss.fm:18152/stream
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio35738_1514909026.jpg" group-title="Web Rádio - Brasil", New Black SP (São Paulo/SP)
 https://servidor39-3.brlogic.com:8238/live
 
-#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio271701_1754643008.png" group-title="Web Rádio - Brasil", MPB FM (Campos dos Goytacazes/RJ)
-https://azura.hotcast.com.br/listen/mpbfm/stream
+#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio271701_1771452183.jpg" group-title="Web Rádio - Brasil", MPB FM (Campos dos Goytacazes/RJ)
+https://server.hotcast.com.br/listen/mpbfm/stream?1796173745527
 
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/d1513c_b1de487fadee49dbbc20084ef8b5c2e0~mv2.png" group-title="Web Rádio - Brasil", Mutante Radio (São Paulo/SP)
 https://s30.maxcast.com.br:8190/live?id=1624640822121
@@ -534,7 +540,7 @@ https://usa10.fastcast4u.com/paulinrio
 https://radios.poolwebwork.com.br/8010/stream
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio15755_1478269483.jpg" group-title="Web Rádio - Brasil", Rádio 80 FM (São Paulo/SP)
-https://centova.euroti.com.br:20001/1/stream.mp3?1590810455343
+https://centova3.transmissaodigital.com:20030/stream
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio240364_1709124581.jpg" group-title="Web Rádio - Brasil", Rádio Axé das Antigas (Goiânia/GO)
 https://stream-159.zeno.fm/gpn0tu4rdv8uv?zs=sVhaTLAQTCGhOtlqSwWetA&1711255236912
@@ -566,6 +572,9 @@ http://live.paineldj.com.br:8085/stream
 #EXTINF:-1 tvg-logo="https://static-media.streema.com/media/cache/6c/bc/6cbcc5c144857e5ba840227e391fdffd.jpg" group-title="Web Rádio - Brasil", Rádio Continental 1120 (Porto Alegre/RS)
 https://s41.maxcast.com.br:8042/live?1737092348785
 
+#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio21510_1604516317.png" group-title="Web Rádio - Brasil", Rádio Cult FM (Rio de Janeiro/RJ)
+https://cast3.hoost.com.br:8663/stream?1796173327047
+
 #EXTINF:-1 tvg-logo="https://dancemusicsuperhits.com/imagens/7997b484ad68bf242d68e3c4a6dd7a98.png" group-title="Web Rádio - Brasil", Rádio Dance Music Super Hits (Santo André/SP)
 https://s35.maxcast.com.br:8074/live
 
@@ -579,7 +588,7 @@ http://centova2.ipstm.net:16200/stream?1785195930053
 https://hts02.brascast.com:9758/live
 
 #EXTINF:-1 tvg-logo="https://static.fcl.com.br/uploads/2019/07/LOGO-GAZETA-ONLINE-site-FCL.png" group-title="Web Rádio - Brasil", Rádio Gazeta Online (São Paulo/SP)
-https://shout25.crossradio.com.br:18006/1;
+https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_ON_LINE.mp3
 
 #EXTINF:-1 tvg-logo="https://www.ghostradios.com/wp-content/uploads/2023/02/GHOST-QUADRADA-2-370x370.png" group-title="Web Rádio - Brasil", Rádio Ghost (Passo Fundo/RS)
 http://servidor39.brlogic.com:8252/live?type=.m3u?ver=568
@@ -603,10 +612,10 @@ https://player-ssl.painelstream.net:8992/live
 https://usa11.fastcast4u.com/proxy/radiomotel?mp=/stream3#.mp3
 
 #EXTINF:-1 tvg-logo="https://www.nostalgiafm.com.br/uploads/1677873571-logo%20nostalgiafm.png" group-title="Web Rádio - Brasil", Rádio Nostalgia FM (São Paulo/SP)
-https://centova2.euroti.com.br:20062/;
+https://centova3.transmissaodigital.com:20034/;
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio199697_1665425699.jpg" group-title="Web Rádio - Brasil", Rádio Pagode 90 (Ponta Grossa/PR)
-http://stream.zeno.fm/hfqaq0bhfg8uv
+https://s03.svrdedicado.org:7732/stream
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio59105_1510573548.jpg" group-title="Web Rádio - Brasil", Rádio Pagu (São Carlos/SP)
 https://servidor28-1.brlogic.com:8354/live
@@ -620,9 +629,6 @@ https://stm10.xcast.com.br:11376/stream
 #EXTINF:-1 tvg-logo="https://minharadioonline.net/contents/153/cover/logo_1889371150.png" group-title="Web Rádio - Brasil", Samba FM (Santos/SP)
 https://hts01.brascast.com:8428/live
 
-#EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio186722_1738565608.png" group-title="Web Rádio - Brasil", Sertanejo FM (Ponta Grossa/PR)
-http://stream.zeno.fm/qcwuy1y3tm0uv
-
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/lg/radio167865_1606821927.png" group-title="Web Rádio - Brasil", Smoothjazz Brasil (Campinas/SP)
 http://ingest4sc.cdn.upx.com:8176/stream?1679958990718
 
@@ -633,7 +639,7 @@ https://centova4.transmissaodigital.com:20001/;type=mp3
 https://servidor32-3.brlogic.com:8230/live?1789002492973
 
 #EXTINF:-1 tvg-logo="https://sometimes-always.com/wp-content/uploads/2019/07/sometimes-always-veneno-20.jpg" group-title="Web Rádio - Brasil", Veneno (São Paulo/SP)
-https://veneno.out.airtime.pro/veneno_b
+https://radio.veneno.live/stream/main
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/Vintage_FM.png" group-title="Web Rádio - Brasil", Vintage FM (Jijoca de Jericoacoara/CE)
 https://streaming.livespanel.com:9170/stream
